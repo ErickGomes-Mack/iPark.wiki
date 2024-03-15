@@ -6,6 +6,16 @@ Seja bem-vindo ao Projeto iPark!
 
 ## O que é o Projeto iPark?
 
+Estacionar é como um jogo de xadrez, mas com iPark, você já sabe qual é a sua jogada!
+
+O iPark é uma plataforma que visa conectar motoristas à vagas de estacionamento de forma mais rápida e segura. Através de uma interface simples e amigável para usuários de aplicativos como Uber, Moovit ou Waze, é possível realizar a reserva de vagas com antecedência e sem se mover ao local para conferir os custos ou disponibilidade das vagas.
+
+O iPark promete trazer de forma simples 2 funções principais:
+Verificar disponibilidade de vagas próximas a si ou no local de destino 
+Realizar a reserva e compra de uma vaga para uso pelo tempo necessário
+
+
+
 
 
 ## Quem somos
